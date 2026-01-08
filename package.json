@@ -1,0 +1,22 @@
+{
+  "name": "playwright-browserless-test",
+  "version": "1.0.0",
+  "description": "Automação de formulário com Playwright e Browserless",
+  "main": "formAutomation.js",
+  "scripts": {
+    "start": "node formAutomation.js",
+    "test": "node formAutomation.js",
+    "test:local": "node formAutomation.js"
+  },
+  "keywords": [
+    "playwright",
+    "browserless",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "playwright": "^1.40.0"
+  }
+}
